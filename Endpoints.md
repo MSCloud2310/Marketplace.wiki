@@ -1,6 +1,7 @@
+<h3>GET</h3>
 <table>
   <tr>
-    <th>Ruta></th>
+    <th>Ruta</th>
     <th>Definicion</th>
   </tr>
   <tr>
@@ -49,11 +50,18 @@
   </tr>
   <tr>
     <td>GET /users/clients/{client_id}/services_purchased/{service_id}</td>
-    <td>Obtener servicios adquirido por id</td>
+    <td>Obtener servicios adquiridos por ID</td>
   </tr>
   <tr>
     <td>GET /users/providers/{provider_id}/services</td>
     <td>Obtener todos los servicios de un proveedor</td>
+  </tr>
+</table>
+<h3>POST</h3>
+<table>
+  <tr>
+    <th>Ruta</th>
+    <th>Definicion</th>
   </tr>
   <tr>
     <td>POST /users/login</td>
@@ -75,6 +83,13 @@
     <td>POST /users/clients/{client_id}/content</td>
     <td>Crear un contenido de un cliente</td>
   </tr>
+</table>
+<h3>PUT</h3>
+<table>
+  <tr>
+    <th>Ruta</th>
+    <th>Definicion</th>
+  </tr>
   <tr>
     <td>PUT /users/clients/{client_id}/cart</td>
     <td>Modificar el carro de un cliente</td>
@@ -94,6 +109,13 @@
   <tr>
     <td>PUT /users/clients/{client_id}/content/{content_id}</td>
     <td>Modificar contenido de un cliente</td>
+  </tr>
+</table>
+<h3>DELETE</h3>
+<table>
+  <tr>
+    <th>Ruta</th>
+    <th>Definicion</th>
   </tr>
   <tr>
     <td>DELETE /users/providers/{provider_id}/services/{service_id}</td>
