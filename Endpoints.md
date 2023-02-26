@@ -15,4 +15,8 @@
 <td>GET /users/providers/{provider_id}</td>
 <td>Get a provider by id</td>
 </tr>
+<tr>
+<td>GET /users/providers</td>
+<td>Get all the providers</td>
+</tr>
 </table>
